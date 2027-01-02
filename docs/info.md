@@ -34,7 +34,7 @@ The render_board module in `checkers.v` calculates the correct RGB values for th
 
 The hvsync_generator module in `hvsync_generator.v` (from [VGA Playground](https://vga-playground.com/?preset=gamepad)) generates the video sync.
 
-The gamepad_pmod_single module in `gamemod_pmod.v` (also from [VGA Playground](https://vga-playground.com/?preset=gamepad)) processes the gamepad input.
+The gamepad_pmod_single module in `gamepad_pmod.v` (also from [VGA Playground](https://vga-playground.com/?preset=gamepad)) processes the gamepad input.
 
 ## How to test
 
